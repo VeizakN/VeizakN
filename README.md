@@ -9,11 +9,11 @@ I make small, lightweight Minecraft mods focused on vanilla-friendly mechanics �
 ### 🌟 Polestar
 Use a vanilla Spyglass to find the North Star in the Overworld night sky. Center it in your lens to hear a quiet chime and briefly reveal a compass rose that rotates as you turn — no coordinates, minimap, or permanent HUD.
 
-**Minecraft:** 26.2  
-**Loader:** Fabric (client-side)  
+**Minecraft:** 26.2 (NeoForge) / 26.3 (Fabric)  
+**Loader:** Fabric / NeoForge (client-side)  
 **License:** MIT
 
-[View on Modrinth](https://modrinth.com/mod/polestar)
+[View on Modrinth](https://modrinth.com/mod/polestar) · [Source code](https://github.com/VeizakN/Polestar)
 
 ---
 
@@ -24,17 +24,18 @@ Wear vanilla gold armor to gain passive Regeneration. The more pieces you equip,
 **Loader:** Forge  
 **License:** MIT
 
-[View on Modrinth](https://modrinth.com/mod/golden-armor-regen)
+[View on Modrinth](https://modrinth.com/mod/golden-armor-regen) · [Source code](https://github.com/VeizakN/Golden-Armor-Regen)
 
 ---
 
 ### 🔥 Eternal Furnace
 Craft Hellfire Netherrack, place it beneath a regular Furnace, and get infinite fuel forever — at the cost of slower smelting.
 
+**Minecraft:** 1.20.1 (Forge) / 26.2 (NeoForge)  
 **Loader:** Forge / NeoForge  
 **License:** MIT
 
-[View on Modrinth](https://modrinth.com/mod/eternal-furnace)
+[View on Modrinth](https://modrinth.com/mod/eternal-furnace) · [Source code](https://github.com/VeizakN/Eternal-Furnace)
 
 ---
 
@@ -45,7 +46,7 @@ Adds the rare **Tidewatch** enchantment for the vanilla Clock. Carry an enchante
 **Loader:** Forge  
 **License:** MIT
 
-[View on Modrinth](https://modrinth.com/mod/deadman-s-clock)
+[View on Modrinth](https://modrinth.com/mod/deadman-s-clock) · [Source code](https://github.com/VeizakN/Deadmans-Clock)
 
 ## About my mods
 
